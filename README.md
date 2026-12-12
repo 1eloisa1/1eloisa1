@@ -4,9 +4,6 @@
 
 **Estudante de Ciência de Dados e Inteligência Artificial (UFPB) | Técnica em Informática (IFPB)**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-7B2CBF?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/SEU-USUARIO-AQUI/)
-[![GitHub](https://img.shields.io/badge/GitHub-240046?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SEU-USUARIO-AQUI)
-
 </div>
 
 ---
