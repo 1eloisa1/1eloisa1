@@ -57,7 +57,7 @@
 
 <div align="center">
 
-<img height="165em" src="https://github-readme-stats.vercel.app/api?username=SEU-USUARIO-AQUI&show_icons=true&theme=radical&bg_color=10002B&title_color=E0AAFF&icon_color=C77DFF&text_color=FFFFFF&border_color=5A189A"/>
-<img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU-USUARIO-AQUI&layout=compact&theme=radical&bg_color=10002B&title_color=E0AAFF&text_color=FFFFFF&border_color=5A189A"/>
+<img height="165em" src="https://github-readme-stats.vercel.app/api?username=1eloisa1 AQUI&show_icons=true&theme=radical&bg_color=10002B&title_color=E0AAFF&icon_color=C77DFF&text_color=FFFFFF&border_color=5A189A"/>
+<img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=1eloisa1 &layout=compact&theme=radical&bg_color=10002B&title_color=E0AAFF&text_color=FFFFFF&border_color=5A189A"/>
 
 </div>
